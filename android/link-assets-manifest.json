@@ -1,0 +1,89 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/NunitoSans-Black.ttf",
+      "sha1": "5e65ccd277f9e3b0b4736e215a3b09fec927f3e9"
+    },
+    {
+      "path": "src/assets/fonts/NunitoSans-Black.woff",
+      "sha1": "fbfa3b53bdc1a3c72d9567914cff1532cec14711"
+    },
+    {
+      "path": "src/assets/fonts/NunitoSans-Black.woff2",
+      "sha1": "7e3863e98c6e225e190dd95da211cf36d47c79f1"
+    },
+    {
+      "path": "src/assets/fonts/NunitoSans-Bold.ttf",
+      "sha1": "5bdc32e8ceafa98a662ff6e9948152f23e5a8995"
+    },
+    {
+      "path": "src/assets/fonts/NunitoSans-Bold.woff",
+      "sha1": "5b7d84e2f36159c024dbe795de46b6a8a76de007"
+    },
+    {
+      "path": "src/assets/fonts/NunitoSans-Bold.woff2",
+      "sha1": "13ec1806557fba015dabf75acf1ad25783489a49"
+    },
+    {
+      "path": "src/assets/fonts/NunitoSans-ExtraBold.ttf",
+      "sha1": "7d7d4dd8742a961810dd9709e39a1003f75afa45"
+    },
+    {
+      "path": "src/assets/fonts/NunitoSans-ExtraBold.woff",
+      "sha1": "4c310f6c279670612b3220867d32b8f46e99beb2"
+    },
+    {
+      "path": "src/assets/fonts/NunitoSans-ExtraBold.woff2",
+      "sha1": "b4023d27563ca9d455c9265310e691559092cd25"
+    },
+    {
+      "path": "src/assets/fonts/NunitoSans-ExtraLight.ttf",
+      "sha1": "4b9fc6e98df5fa7b5f3f7dd4bb44b2fcaebf90dc"
+    },
+    {
+      "path": "src/assets/fonts/NunitoSans-ExtraLight.woff",
+      "sha1": "8b2b5d5591a7d388bdc7baedaf31df5bb542d142"
+    },
+    {
+      "path": "src/assets/fonts/NunitoSans-ExtraLight.woff2",
+      "sha1": "e313cd35e0fe3888224c95ba9056c3bddf709bf2"
+    },
+    {
+      "path": "src/assets/fonts/NunitoSans-Light.ttf",
+      "sha1": "16368b811b1dfac900bd8dc924fef964d5ee8fc5"
+    },
+    {
+      "path": "src/assets/fonts/NunitoSans-Light.woff",
+      "sha1": "e2b8decd86af02570239cbcaa6ba619290379ac7"
+    },
+    {
+      "path": "src/assets/fonts/NunitoSans-Light.woff2",
+      "sha1": "ee7f4372ca4e4c2fd5a95eafa57549a8ed8b49b8"
+    },
+    {
+      "path": "src/assets/fonts/NunitoSans-Regular.ttf",
+      "sha1": "54093ae527b1e170c86c9c5b5a807826feffaa34"
+    },
+    {
+      "path": "src/assets/fonts/NunitoSans-Regular.woff",
+      "sha1": "55de627eabacabd3064ac794187a5f16402f35c9"
+    },
+    {
+      "path": "src/assets/fonts/NunitoSans-Regular.woff2",
+      "sha1": "304131f159e2bb7d625935947bc4f2bd2aeb9c21"
+    },
+    {
+      "path": "src/assets/fonts/NunitoSans-SemiBold.ttf",
+      "sha1": "3abff7a179fd03a2ad9c1a7fe5cd37c61efa8461"
+    },
+    {
+      "path": "src/assets/fonts/NunitoSans-SemiBold.woff",
+      "sha1": "4ea14a8477f35c7211cd080c67c932b5a9fb5889"
+    },
+    {
+      "path": "src/assets/fonts/NunitoSans-SemiBold.woff2",
+      "sha1": "6138ff4385d73177d9553211d2cd2cbb606aea2e"
+    }
+  ]
+}

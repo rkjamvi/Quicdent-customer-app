@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+	<style>
+		tspan { white-space:pre }
+		.shp0 { fill: #732c81 } 
+	</style>
+	<path id="Layer" fill-rule="evenodd" class="shp0" d="M2 20L22 20L22 22L2 22L2 20ZM4 12L6 12L6 19L4 19L4 12ZM9 12L11 12L11 19L9 19L9 12ZM13 12L15 12L15 19L13 19L13 12ZM18 12L20 12L20 19L18 19L18 12ZM2 7L12 2L22 7L22 11L2 11L2 7ZM12 8C12.27 8 12.52 7.89 12.71 7.71C12.89 7.52 13 7.27 13 7C13 6.73 12.89 6.48 12.71 6.29C12.52 6.11 12.27 6 12 6C11.73 6 11.48 6.11 11.29 6.29C11.11 6.48 11 6.73 11 7C11 7.27 11.11 7.52 11.29 7.71C11.48 7.89 11.73 8 12 8Z" />
+</svg>
